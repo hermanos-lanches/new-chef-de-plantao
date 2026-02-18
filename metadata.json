@@ -1,0 +1,8 @@
+{
+  "name": "GastroFreela",
+  "description": "The Uber for Gastronomy Freelancers. Connects professionals to restaurants for shifts.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
